@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Lantern Current — one-page game idea</title><desc id="desc">A visual pitch sheet showing a boat, a mirror, the lit route to a dock, the player turn, goal, challenge, and replay value.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#10223d"/><stop offset="1" stop-color="#071326"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1200" height="900" rx="30" fill="url(#bg)"/>
+  <text x="64" y="78" fill="#ffd66d" font-family="Arial,sans-serif" font-size="20" letter-spacing="5" font-weight="700">BLUE HOUR GAMES PRESENTS</text>
+  <text x="60" y="151" fill="#f6f2e8" font-family="Arial,sans-serif" font-size="64" font-weight="700">LANTERN CURRENT</text>
+  <text x="64" y="190" fill="#a9c8d2" font-family="Arial,sans-serif" font-size="23">A calm, turn-based river-routing puzzle</text>
+  <rect x="60" y="228" width="1080" height="385" rx="24" fill="#09182b" stroke="#31536a" stroke-width="2"/>
+  <text x="92" y="273" fill="#93b8c6" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">A NORMAL TURN</text>
+  <path d="M165 455 C305 455 325 365 455 365 S605 475 730 475 S875 385 1035 385" fill="none" stroke="#174d69" stroke-width="96" stroke-linecap="round"/>
+  <path d="M165 455 C305 455 325 365 455 365 S605 475 730 475 S875 385 1035 385" fill="none" stroke="#2c8295" stroke-width="3" stroke-dasharray="12 13" opacity=".8"/>
+  <path d="M165 455 C305 455 325 365 455 365" fill="none" stroke="#ffd66d" stroke-width="14" stroke-linecap="round" filter="url(#glow)"/>
+  <g transform="translate(200 455)"><path d="M-38 0H38L25 22H-25Z" fill="#e9a85c" stroke="#fff0c7" stroke-width="3"/><path d="M-4 -38V-4L22 -12Z" fill="#fff1c4" stroke="#ffd66d" stroke-width="3"/><circle cx="0" cy="-43" r="5" fill="#ffd66d"/></g>
+  <g transform="translate(430 367) rotate(45)"><rect x="-22" y="-22" width="44" height="44" rx="7" fill="#bce6e4" stroke="#f4ffff" stroke-width="4"/><path d="M-12 13L13 -12" stroke="#387e8e" stroke-width="5"/></g>
+  <g transform="translate(1035 385)"><circle r="35" fill="#ffd66d" opacity=".18"/><rect x="-33" y="-18" width="66" height="38" rx="7" fill="#966b46" stroke="#f4d3a0" stroke-width="3"/><path d="M-25 -7H25M-20 8H20" stroke="#e8bd80" stroke-width="4"/></g>
+  <path d="M682 438l24 -39 24 39z" fill="#657484" stroke="#aab6c2" stroke-width="3"/><text x="694" y="461" fill="#c4d2d7" font-family="Arial,sans-serif" font-size="14">ROCK</text>
+  <path d="M280 510h70" stroke="#a9c8d2" stroke-width="3" marker-end="url(#arrow)"/><text x="287" y="540" fill="#a9c8d2" font-family="Arial,sans-serif" font-size="15">light wakes current</text>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#a9c8d2"/></marker></defs>
+  <g font-family="Arial,sans-serif">
+    <rect x="90" y="565" width="300" height="34" rx="17" fill="#172b44"/><text x="108" y="588" fill="#f6f2e8" font-size="16">1  Rotate mirror</text>
+    <rect x="410" y="565" width="300" height="34" rx="17" fill="#172b44"/><text x="428" y="588" fill="#f6f2e8" font-size="16">2  Check lit river</text>
+    <rect x="730" y="565" width="300" height="34" rx="17" fill="#172b44"/><text x="748" y="588" fill="#f6f2e8" font-size="16">3  Tap DRIFT</text>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <rect x="60" y="652" width="335" height="192" rx="20" fill="#132942" stroke="#31536a"/>
+    <text x="88" y="694" fill="#ffd66d" font-size="19" font-weight="700" letter-spacing="2">PLAYER GOAL</text>
+    <text x="88" y="735" fill="#f6f2e8" font-size="20"><tspan x="88" dy="0">Guide the paper boat</tspan><tspan x="88" dy="29">to the glowing dock.</tspan></text>
+    <rect x="432" y="652" width="335" height="192" rx="20" fill="#132942" stroke="#31536a"/>
+    <text x="460" y="694" fill="#ffd66d" font-size="19" font-weight="700" letter-spacing="2">THE CHALLENGE</text>
+    <text x="460" y="735" fill="#f6f2e8" font-size="20"><tspan x="460" dy="0">Aim around bends; rocks</tspan><tspan x="460" dy="29">block the beam and route.</tspan></text>
+    <rect x="804" y="652" width="336" height="192" rx="20" fill="#132942" stroke="#31536a"/>
+    <text x="832" y="694" fill="#ffd66d" font-size="19" font-weight="700" letter-spacing="2">WHY PLAY AGAIN?</text>
+    <text x="832" y="735" fill="#f6f2e8" font-size="20"><tspan x="832" dy="0">Fast reset, new layouts,</tspan><tspan x="832" dy="29">and optional fireflies.</tspan></text>
+  </g>
+  <text x="600" y="878" text-anchor="middle" fill="#82a4b2" font-family="Arial,sans-serif" font-size="14">2–4 MINUTE LEVELS  •  NO TIMER  •  TABLET-FIRST (PROPOSAL)</text>
+</svg>
